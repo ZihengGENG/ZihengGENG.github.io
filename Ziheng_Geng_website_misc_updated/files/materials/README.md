@@ -1,0 +1,1 @@
+Place your actual poster and slide files here. Use descriptive filenames, preferably PDF for browser viewing. Set `poster` or `slides` in the corresponding `data.js` publication or talk entry, e.g. `files/materials/my-paper-slides.pdf`. Leave the field empty if no material is available.

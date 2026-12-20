@@ -1,0 +1,1 @@
+Add your own photographs here and add entries to the `photos` array in `data.js`, using `src`, `title`, and optional `caption`. Gallery is displayed inside Miscellaneous and supports a lightbox. No personal photos are included in this folder yet.
