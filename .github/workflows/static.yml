@@ -1,18 +1,22 @@
 name: Deploy academic website to Pages
 
+
 on:
   push:
     branches: [master]
   workflow_dispatch:
+
 
 permissions:
   contents: read
   pages: write
   id-token: write
 
+
 concurrency:
   group: pages
   cancel-in-progress: false
+
 
 jobs:
   deploy:
@@ -25,6 +29,10 @@ jobs:
         uses: actions/checkout@v4
       - name: Setup Pages
         uses: actions/configure-pages@v5
+      - name: Restore original publication figures
+        run: |
+          mkdir -p Ziheng_Geng_website_misc_updated/images
+          cp images/KRF_2.png images/Vibration.png Ziheng_Geng_website_misc_updated/images/
       - name: Upload website
         uses: actions/upload-pages-artifact@v4
         with:
@@ -32,3 +40,4 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
